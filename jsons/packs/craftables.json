@@ -28,14 +28,19 @@
       "pack_description": "Allows you to craft Enchanted Golden Apples."
     },
     {
-      "pack_id": "CraftableNameTags",
-      "pack_name": "Craftable Name Tags",
-      "pack_description": "Allows you to craft Name Tags."
-    },
-    {
       "pack_id": "CraftableBlackstone",
       "pack_name": "Craftable Blackstone",
       "pack_description": "Allows you to craft Blackstone or Polished Blackstone, using Basalt &amp; Coal/Charcoal."
+    },
+    {
+      "pack_id": "CraftableIce2x2",
+      "pack_name": "Craftable Ice 2x2",
+      "pack_description": "Allows you to craft Ice from Icicles in a 2x2."
+    },
+    {
+      "pack_id": "CraftableCoralBlocks3x3",
+      "pack_name": "Craftable Ice 3x3",
+      "pack_description": "Allows you to craft Ice from Icicles in a 3x3."
     }
   ]
 }

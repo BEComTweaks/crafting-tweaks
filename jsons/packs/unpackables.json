@@ -21,6 +21,11 @@
       "pack_id": "UnpackableMagma",
       "pack_name": "Unpackable Magma",
       "pack_description": "Allows you to break down Magma Blocks into 4 Magma Creams."
+    },
+    {
+      "pack_id": "UnpackableAmethyst",
+      "pack_name": "Unpackable Amethyst",
+      "pack_description": "Allows you to break down Amethyst Blocks into 4 Amethyst Shards."
     }
   ]
 }

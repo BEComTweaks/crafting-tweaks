@@ -1,0 +1,20 @@
+{
+  "format_version": "1.19.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "bt:ice_from_icicles_3x3"
+    },
+    "tags": ["crafting_table"],
+    "priority": 0,
+    "result": {
+      "item": "minecraft:ice",
+      "count": 1
+    },
+    "pattern": ["III","III","III"],
+    "key": {
+      "I": {
+        "item": "minecraft:icicle"
+      }
+    }
+  }
+}
