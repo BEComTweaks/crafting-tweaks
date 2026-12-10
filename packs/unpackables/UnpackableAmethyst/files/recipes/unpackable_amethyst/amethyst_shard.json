@@ -1,0 +1,19 @@
+{
+  "format_version": "1.19.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "bt:amethyst_shard_from_block"
+    },
+    "tags": ["crafting_table"],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "minecraft:amethyst_block"
+      }
+    ],
+    "result": {
+      "item": "minecraft:amethyst_shard",
+      "count": 4
+    }
+  }
+}
