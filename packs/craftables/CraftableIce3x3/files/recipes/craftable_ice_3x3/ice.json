@@ -10,7 +10,7 @@
       "item": "minecraft:ice",
       "count": 1
     },
-    "pattern": ["III","III","III"],
+    "pattern": ["III", "III", "III"],
     "key": {
       "I": {
         "item": "minecraft:icicle"

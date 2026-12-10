@@ -340,14 +340,22 @@ async function updateURL(st) {
   window.history.replaceState({}, "", url);
   if (!st.raw.length || typeof CompressionStream === "undefined") return;
   try {
-    const stream = new Blob([st.raw.join("*")]).stream()
+    const stream = new Blob([st.raw.join("*")])
+      .stream()
       .pipeThrough(new CompressionStream("deflate-raw"));
     const bytes = new Uint8Array(await new Response(stream).arrayBuffer());
-    const packed = btoa(String.fromCharCode(...bytes)).replaceAll("+", "-").replaceAll("/", "_").replace(/=+$/, "");
+    const packed = btoa(String.fromCharCode(...bytes))
+      .replaceAll("+", "-")
+      .replaceAll("/", "_")
+      .replace(/=+$/, "");
     const compact = new URL(url);
     compact.searchParams.delete("st");
     compact.searchParams.set("st_def", packed);
-    if (compact.href.length < url.href.length && revision === selectionRevision && window.location.href === url.href) {
+    if (
+      compact.href.length < url.href.length &&
+      revision === selectionRevision &&
+      window.location.href === url.href
+    ) {
       window.history.replaceState({}, "", compact);
     }
   } catch {}
@@ -361,9 +369,13 @@ async function loadedParamsChecker() {
   } else if (params.has("st_def")) {
     const revision = selectionRevision;
     try {
-      const binary = atob(params.get("st_def").replaceAll("-", "+").replaceAll("_", "/"));
+      const binary = atob(
+        params.get("st_def").replaceAll("-", "+").replaceAll("_", "/"),
+      );
       const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
-      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+      const stream = new Blob([bytes])
+        .stream()
+        .pipeThrough(new DecompressionStream("deflate-raw"));
       const reader = stream.getReader();
       const chunks = [];
       let size = 0;
